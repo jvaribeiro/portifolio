@@ -716,25 +716,87 @@ footer a {
 }
 
 .case-study-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  overflow-y: auto;
   padding: 1rem;
 }
 
+.case-study-modal.hidden {
+  display: none;
+}
+
 .case-study-backdrop {
+  position: absolute;
+  inset: 0;
   background: rgba(17, 27, 28, 0.58);
   backdrop-filter: blur(8px);
 }
 
 .case-study-panel {
-  max-width: 58rem;
-  border-color: rgba(32, 41, 43, 0.12);
+  position: relative;
+  z-index: 1;
+  width: min(100%, 58rem);
+  max-height: calc(100vh - 2rem);
+  overflow-y: auto;
+  border: 1px solid var(--line);
   border-radius: 1.25rem;
   background: var(--surface);
   box-shadow: 0 28px 80px rgba(17, 27, 28, 0.25);
   animation: case-modal-in 280ms var(--ease-out);
 }
 
+.case-study-close {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  z-index: 2;
+  display: grid;
+  width: 2.5rem;
+  height: 2.5rem;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  color: var(--ink);
+  background: var(--surface);
+  cursor: pointer;
+}
+
 .case-study-content {
-  padding: clamp(1.25rem, 4vw, 2.5rem);
+  padding: 4rem clamp(1.25rem, 4vw, 2.5rem) clamp(1.25rem, 4vw, 2.5rem);
+}
+
+.case-study-media {
+  aspect-ratio: 16 / 9;
+  margin: 1.25rem 0 1.5rem;
+  overflow: hidden;
+  border-radius: 0.75rem;
+  background: var(--forest);
+}
+
+.case-study-media iframe,
+.case-study-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  object-fit: cover;
+}
+
+.case-study-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.35rem 0.7rem;
+  border: 1px solid rgba(var(--accent-rgb), 0.16);
+  border-radius: 999px;
+  color: var(--accent);
+  background: rgba(var(--accent-rgb), 0.07);
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
 }
 
 .case-study-title,
@@ -742,9 +804,44 @@ footer a {
   color: var(--ink);
 }
 
+.case-study-title {
+  margin: 0.65rem 0 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.case-study-psr {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
 .case-study-psr-item,
 .case-study-tag {
   border-color: var(--line);
+}
+
+.case-study-psr-item {
+  padding-left: 0.9rem;
+  border-left: 2px solid rgba(var(--accent-rgb), 0.3);
+}
+
+.case-study-psr-item h4,
+.case-study-section h4 {
+  margin: 0 0 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.case-study-psr-item p,
+.case-study-section p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.7;
 }
 
 .case-study-psr-item--problem h4,
@@ -753,13 +850,77 @@ footer a {
   color: var(--accent);
 }
 
+.case-study-section {
+  margin-top: 1.5rem;
+}
+
+.case-study-section h4 {
+  color: var(--ink);
+}
+
+.case-study-tags,
+.case-study-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.case-study-tag {
+  padding: 0.35rem 0.65rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--muted);
+  background: var(--page);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.case-study-challenge {
+  padding-left: 0.9rem;
+  border-left: 2px solid var(--accent);
+}
+
+.case-study-actions {
+  margin-top: 1.75rem;
+}
+
 .case-study-action {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1.1rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--ink);
+  background: var(--surface);
+  font-size: 0.85rem;
+  font-weight: 600;
   transition: transform 150ms var(--ease-out), background-color 160ms ease;
 }
 
 .case-study-action--primary {
   color: #fff;
   background: var(--accent);
+}
+
+.case-study-action:hover {
+  transform: translateY(-2px);
+}
+
+@media (max-width: 640px) {
+  .case-study-psr {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .case-study-content {
+    padding: 3.75rem 1.1rem 1.25rem;
+  }
+
+  .case-study-actions a {
+    width: 100%;
+  }
 }
 
 @keyframes case-modal-in {
