@@ -78,8 +78,6 @@ const CASE_STUDIES = {
         challenge: 'Equilibrar estética moderna com performance: otimizei imagens, usei CSS Grid/Flexbox para layouts complexos e garanti contraste adequado em todos os breakpoints sem depender de frameworks.',
         demoUrl: 'https://viagens-landing-page-self.vercel.app/',
         codeUrl: 'https://github.com/jvaribeiro/viagens--landing-page',
-        mediaType: 'iframe',
-        mediaSrc: 'https://viagens-landing-page-self.vercel.app/',
         fallbackImage: 'asset/Agencia-de-Viagens.png'
     },
     automacao: {
@@ -93,8 +91,6 @@ const CASE_STUDIES = {
         challenge: 'Integrar três camadas distintas: firmware em C lendo sensores e acionando atuadores, servidor HTTP embarcado no Pico W servindo o dashboard, e front-end consumindo dados via polling/WebSocket local — tudo com hardware limitado e conectividade instável em ambiente rural.',
         demoUrl: 'https://simulacao-sistema-de-automacao-pecu.vercel.app/',
         codeUrl: 'https://github.com/jvaribeiro/tcc-automacao',
-        mediaType: 'iframe',
-        mediaSrc: 'https://simulacao-sistema-de-automacao-pecu.vercel.app/',
         fallbackImage: 'asset/Automacao-Pecuaria.jpeg'
     }
 };
@@ -112,14 +108,9 @@ function renderCaseStudy(id) {
     const challengeClass = 'case-study-challenge';
     const primaryClass = 'case-study-action--primary';
 
-    const mediaHtml = data.mediaType === 'iframe'
-        ? `<div class="case-study-media">
-               <iframe src="${data.mediaSrc}" title="Demo: ${data.title}" loading="lazy"
-                   sandbox="allow-scripts allow-same-origin allow-popups"></iframe>
-           </div>`
-        : `<div class="case-study-media">
-               <img src="${data.fallbackImage}" alt="Preview: ${data.title}">
-           </div>`;
+    const mediaHtml = `<div class="case-study-media">
+        <img src="${data.fallbackImage}" alt="Imagem do projeto: ${data.title}">
+    </div>`;
 
     caseContent.innerHTML = `
         <span class="case-study-badge ${badgeClass}">${data.badge}</span>
@@ -141,7 +132,7 @@ function renderCaseStudy(id) {
         </div>
         <div class="case-study-section">
             <h4>Meu papel</h4>
-            <p class="text-gray-300 text-sm leading-relaxed">${data.role}</p>
+            <p class="case-study-role">${data.role}</p>
         </div>
         <div class="case-study-section">
             <h4>Stack</h4>
