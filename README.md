@@ -2,7 +2,7 @@
 
 Bem-vindo ao repositório do meu portfólio pessoal. Este é um site de página única (single-page) desenvolvido para apresentar minhas habilidades, experiências e projetos na área de desenvolvimento de software.
 
-Pré-visualização do Site: <img width="2544" height="1286" alt="image" src="https://github.com/user-attachments/assets/74a061f0-79ef-4a5e-a495-cb283056e130" />
+Pré-visualização do Site: <img width="1752" height="897" alt="image" src="https://github.com/user-attachments/assets/c43fb8ce-3f38-4eeb-a152-21572704a2bd" />
 
 
 ### ✨ Funcionalidades
