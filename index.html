@@ -489,18 +489,67 @@
 
                 <!-- Container da Timeline -->
                 <div class="relative max-w-6xl mx-auto" role="list" aria-label="Experiências profissionais">
-                    <!-- Linha da timeline (à esquerda em mobile, e no centro em telas maiores) -->
-                    <div class="absolute left-2.5 md:left-1/2 w-0.5 h-full bg-gray-700/50 transform md:-translate-x-1/2"
-                        aria-hidden="true"></div>
+                    <!-- Linha da timeline à esquerda -->
+                    <div class="absolute left-2.5 w-0.5 h-full bg-gray-700/50" aria-hidden="true"></div>
 
-                    <!-- Item da Timeline 1 -->
+                    <!-- ===== [27/12/2026] - INICIO DA MODIFICACAO: ADICIONA EXPERIENCIA ATUAL NA TIMELINE ===== -->
+                    <!-- Item da Timeline 1 - Experiência atual -->
                     <div class="relative pl-10 md:pl-0 mb-12" role="listitem">
                         <!-- Ponto na linha -->
-                        <div class="absolute w-5 h-5 bg-gray-800 border-4 border-blue-400 rounded-full mt-5 left-2.5 md:left-1/2 transform -translate-x-1/2 z-10 shadow-[0_0_15px_rgba(59,130,246,0.5)]"
+                        <div class="absolute w-5 h-5 bg-gray-800 border-4 border-blue-400 rounded-full mt-5 left-2.5 transform -translate-x-1/2 z-10 shadow-[0_0_15px_rgba(59,130,246,0.5)]"
                             aria-hidden="true"></div>
 
-                        <!-- Conteúdo (à direita em telas maiores) -->
-                        <div class="md:w-[calc(50%-2.5rem)] md:ml-auto">
+                        <!-- Conteúdo à direita da linha -->
+                        <div>
+                            <article
+                                class="timeline-card bg-gray-900/40 backdrop-blur-sm border border-gray-700 p-6 rounded-2xl hover:bg-gray-800/60 transition-all duration-300 shadow-xl hover:shadow-blue-500/10 group relative overflow-hidden">
+                                <div
+                                    class="absolute top-0 left-0 w-1 h-full bg-blue-400 group-hover:w-2 transition-all duration-300">
+                                </div>
+                                <div class="flex flex-col mb-4 pl-2">
+                                    <div class="flex flex-wrap items-center gap-3 mb-1">
+                                        <h3 class="text-xl font-bold text-white">Desenvolvedor Full Stack</h3>
+                                        <span
+                                            class="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-blue-500/20 text-blue-400 border border-blue-500/30">Atual</span>
+                                    </div>
+                                    <p class="text-blue-400 font-semibold mb-2">Opportunity</p>
+                                    <time datetime="2026-11"
+                                        class="text-sm text-gray-400 flex items-center gap-1.5 font-medium">
+                                        <svg class="w-4 h-4 text-gray-500" fill="none" stroke="currentColor"
+                                            viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z">
+                                            </path>
+                                        </svg>
+                                        Nov/2026 – Atual · Remoto · Internacional
+                                    </time>
+                                </div>
+                                <p class="text-gray-300 pl-2 leading-relaxed">Desenvolvimento e manutenção de sistemas
+                                    web, implementação de funcionalidades e regras de negócio, integração com banco de
+                                    dados e participação no processo de implantação de versões em ambientes de
+                                    homologação e produção.</p>
+                                <div class="flex flex-wrap gap-2 mt-4">
+                                    <span class="timeline-tech">PHP</span>
+                                    <span class="timeline-tech">SQL</span>
+                                    <span class="timeline-tech">JavaScript</span>
+                                    <span class="timeline-tech">HTML/CSS</span>
+                                    <span class="timeline-tech">Git</span>
+                                    <span class="timeline-tech">MadBuilder</span>
+                                    <span class="timeline-tech">Adianti</span>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                    <!-- ===== FIM DA MODIFICACAO ===== -->
+
+                    <!-- Item da Timeline 2 -->
+                    <div class="relative pl-10 md:pl-0 mb-12" role="listitem">
+                        <!-- Ponto na linha -->
+                        <div class="absolute w-5 h-5 bg-gray-800 border-4 border-blue-400 rounded-full mt-5 left-2.5 transform -translate-x-1/2 z-10 shadow-[0_0_15px_rgba(59,130,246,0.5)]"
+                            aria-hidden="true"></div>
+
+                        <!-- Conteúdo à direita da linha -->
+                        <div>
                             <article
                                 class="timeline-card bg-gray-900/40 backdrop-blur-sm border border-gray-700 p-6 rounded-2xl hover:bg-gray-800/60 transition-all duration-300 shadow-xl hover:shadow-blue-500/10 group relative overflow-hidden">
                                 <div
@@ -536,27 +585,25 @@
                     </div>
 
                     <!-- Item da Timeline 2 -->
+                    <!-- ===== [27/12/2026] - INICIO DA MODIFICACAO: ALINHA TODAS AS EXPERIENCIAS A DIREITA ===== -->
                     <div class="relative pl-10 md:pl-0 mb-12" role="listitem">
                         <!-- Ponto na linha -->
-                        <div class="absolute w-5 h-5 bg-gray-800 border-4 border-blue-400 rounded-full mt-5 left-2.5 md:left-1/2 transform -translate-x-1/2 z-10 shadow-[0_0_15px_rgba(59,130,246,0.5)]"
+                        <div class="absolute w-5 h-5 bg-gray-800 border-4 border-blue-400 rounded-full mt-5 left-2.5 transform -translate-x-1/2 z-10 shadow-[0_0_15px_rgba(59,130,246,0.5)]"
                             aria-hidden="true"></div>
 
-                        <!-- Conteúdo (à esquerda em telas maiores) -->
-                        <div class="md:w-[calc(50%-2.5rem)] md:mr-auto md:text-right">
+                        <!-- Conteúdo à direita da linha -->
+                        <div>
                             <article
                                 class="timeline-card bg-gray-900/40 backdrop-blur-sm border border-gray-700 p-6 rounded-2xl hover:bg-gray-800/60 transition-all duration-300 shadow-xl hover:shadow-blue-500/10 group relative overflow-hidden">
                                 <div
-                                    class="absolute top-0 right-0 w-1 h-full bg-blue-400 group-hover:w-2 transition-all duration-300 md:block hidden">
+                                    class="absolute top-0 left-0 w-1 h-full bg-blue-400 group-hover:w-2 transition-all duration-300">
                                 </div>
-                                <div
-                                    class="absolute top-0 left-0 w-1 h-full bg-blue-400 group-hover:w-2 transition-all duration-300 md:hidden block">
-                                </div>
-                                <div class="flex flex-col mb-4 md:pr-2 pl-2 md:pl-0">
+                                <div class="flex flex-col mb-4 pl-2">
                                     <h3 class="text-xl font-bold text-white mb-1">
                                         Estagiário</h3>
                                     <p class="text-blue-400 font-semibold mb-2">SEBRAE/RN</p>
                                     <time datetime="2021-07"
-                                        class="text-sm text-gray-400 flex items-center md:justify-end gap-1.5 font-medium">
+                                        class="text-sm text-gray-400 flex items-center gap-1.5 font-medium">
                                         <svg class="w-4 h-4 text-gray-500" fill="none" stroke="currentColor"
                                             viewBox="0 0 24 24">
                                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
@@ -566,11 +613,11 @@
                                         Jul/2021 – Abr/2023
                                     </time>
                                 </div>
-                                <p class="text-gray-300 md:pr-2 pl-2 md:pl-0 leading-relaxed">Atendimento e orientação
+                                <p class="text-gray-300 pl-2 leading-relaxed">Atendimento e orientação
                                     empresarial, gerenciamento de dados e realização de processos focados em simplificar
                                     a rotina para os MEIs locais.
                                 </p>
-                                <div class="flex flex-wrap gap-2 mt-4 md:justify-start">
+                                <div class="flex flex-wrap gap-2 mt-4">
                                     <span class="timeline-tech">Word</span>
                                     <span class="timeline-tech">Excel</span>
                                     <span class="timeline-tech">Atendimento</span>
@@ -582,15 +629,16 @@
                             </article>
                         </div>
                     </div>
+                    <!-- ===== FIM DA MODIFICACAO ===== -->
 
                     <!-- Item da Timeline 3 -->
                     <div class="relative pl-10 md:pl-0" role="listitem">
                         <!-- Ponto na linha -->
-                        <div class="absolute w-5 h-5 bg-gray-800 border-4 border-blue-400 rounded-full mt-5 left-2.5 md:left-1/2 transform -translate-x-1/2 z-10 shadow-[0_0_15px_rgba(59,130,246,0.5)]"
+                        <div class="absolute w-5 h-5 bg-gray-800 border-4 border-blue-400 rounded-full mt-5 left-2.5 transform -translate-x-1/2 z-10 shadow-[0_0_15px_rgba(59,130,246,0.5)]"
                             aria-hidden="true"></div>
 
-                        <!-- Conteúdo (à direita em telas maiores) -->
-                        <div class="md:w-[calc(50%-2.5rem)] md:ml-auto">
+                        <!-- Conteúdo à direita da linha -->
+                        <div>
                             <article
                                 class="timeline-card bg-gray-900/40 backdrop-blur-sm border border-gray-700 p-6 rounded-2xl hover:bg-gray-800/60 transition-all duration-300 shadow-xl hover:shadow-blue-500/10 group relative overflow-hidden">
                                 <div
